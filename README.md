@@ -188,4 +188,4 @@ Module: Linux Commands and Bash Navigation
 
 Aspiring SOC Analyst | Cybersecurity Enthusiast | Linux Learner
 
-GitHub:[ https://github.com/constantineedie26-star/Linux-Log-File-Analysis-Using-Bash/new/main?readme=1](https://github.com/constantineedie26-star/Linux-Log-File-Analysis-Using-Bash/tree/main)
+GitHub:https://github.com/constantineedie26-star/Linux-Log-File-Analysis-Using-Bash/tree/main
