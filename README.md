@@ -42,7 +42,7 @@ After completing this lab, I was able to:
 
 ## Commands Used
 
-### Step 1 — Navigate to the Logs Directory
+### Step 1-Navigate to the Logs Directory
 
 ```bash
 cd /home/analyst/logs
@@ -52,7 +52,7 @@ This command changes the current working directory to the folder containing the 
 
 ---
 
-### Step 2 — List the Directory Contents
+### Step 2-List the Directory Contents
 
 ```bash
 ls
@@ -68,7 +68,7 @@ The `ls` command confirms that the log file exists.
 
 ---
 
-### Step 3 — Display the Beginning of the Log File
+### Step 3-Display the Beginning of the Log File
 
 ```bash
 head server_logs.txt
@@ -161,7 +161,7 @@ Mastering basic Linux commands is an essential first step toward performing effe
 ## Screenshot
 
 ```markdown
-[Linux Log Analysis Lab](https://imgur.com/Zcpt3VM)
+Linux Log Analysis Lab:https://imgur.com/Zcpt3VM
 ```
 
 ---
